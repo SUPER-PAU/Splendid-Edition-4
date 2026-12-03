@@ -5,6 +5,7 @@
 # Recommended: add any editor/OS/tool-specific ignore rules from the Global/ templates as needed.
 # See: https://github.com/github/gitignore/tree/main/Global
 #
+/.idea
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/
@@ -136,3 +137,20 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+
+# Used assets
+/[Aa]ssets/Models/
+/[Aa]ssets/Models.meta
+
+/[Aa]ssets/Character/
+/[Aa]ssets/Character.meta
+
+/[Aa]ssets/Environment/
+/[Aa]ssets/Environment.meta
+
+/[Aa]ssets/Materials/
+/[Aa]ssets/Materials.meta
+
+/[Aa]ssets/Audio/
+/[Aa]ssets/Audio.meta

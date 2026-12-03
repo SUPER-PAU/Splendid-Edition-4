@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4035702433176050399
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5988875052827847407}
+  - component: {fileID: 7294502627466316967}
+  - component: {fileID: 6228574103284140246}
+  m_Layer: 0
+  m_Name: MinimapSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5988875052827847407
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4035702433176050399}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 960.07983, y: 539.5278, z: 80.234505}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7294502627466316967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4035702433176050399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GlobalObjectIdHash: 4271839235
+  InScenePlacedSourceGlobalObjectIdHash: 0
+  DeferredDespawnTick: 0
+  Ownership: 1
+  AlwaysReplicateAsRoot: 0
+  SynchronizeTransform: 1
+  ActiveSceneSynchronization: 0
+  SceneMigrationSynchronization: 0
+  SpawnWithObservers: 1
+  DontDestroyWithOwner: 0
+  AutoObjectParentSync: 1
+  SyncOwnerTransformWhenParented: 1
+  AllowOwnerToParent: 0
+--- !u!114 &6228574103284140246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4035702433176050399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c6a890f1d4dc843963affa6741580b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShowTopMostFoldoutHeaderGroup: 1
+  mapRoot: {fileID: 0}
+  moduleRoot: {fileID: 0}
+  otherPlayersRoot: {fileID: 0}
+  playerIcon: {fileID: 0}
+  modulePrefab: {fileID: 8297555131241907914, guid: e362ccd1d5f1efb4caec27c2091abbc3, type: 3}
+  markerPrefab: {fileID: 2876432069401830201, guid: a1c439c7b0d04d4419071ebd26faaba2, type: 3}
+  playerIconPrefab: {fileID: 421675936736279244, guid: 5347d34cf27f3f543b3365d993fdfdf4, type: 3}
+  markerDefinitions:
+  - type: 1
+    sprite: {fileID: 21300000, guid: 6d43af839095bb34c9ef2ee1474b9aeb, type: 3}
+    color: {r: 1, g: 0, b: 0, a: 1}
+    maxPulseScale: 10
+  - type: 2
+    sprite: {fileID: 21300000, guid: a89564c79b6903741ac0e1ac7fb52d7c, type: 3}
+    color: {r: 0.017065287, g: 1, b: 0, a: 1}
+    maxPulseScale: 18
+  - type: 3
+    sprite: {fileID: 21300000, guid: 56e19d75901892e4e9088e83c6ee81ce, type: 3}
+    color: {r: 0, g: 0.73912525, b: 1, a: 1}
+    maxPulseScale: 6
+  cameraTransform: {fileID: 0}
+  pixelsPerWorldUnit: 0.6
+  refreshInterval: 0.25
+  rotateWithCamera: 1
+  playerAlwaysCenter: 1
